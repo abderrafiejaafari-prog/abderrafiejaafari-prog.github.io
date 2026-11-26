@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abderrafie Jaafari | Big Data &amp; cybersécurité</title>
+  <meta name="description" content="Portfolio d’Abderrafie Jaafari, étudiant en 4e année en Big Data à l’UIR. Stage en cybersécurité chez Redal et projets en informatique.">
+  <meta name="theme-color" content="#101514">
+  <style>
+    :root { color-scheme:dark; --bg:#101514; --ink:#f1f5ed; --lime:#c4fc67; --muted:#b4bfb7; --rule:#36423b; --mono:Consolas,monospace }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--bg); color:var(--ink); font:1rem/1.55 "Segoe UI",Arial,sans-serif }
+    a { color:inherit; text-underline-offset:.28em }
+    a:hover { color:var(--lime) }
+    a:focus-visible { outline:2px solid var(--lime); outline-offset:4px }
+    .wrap { width:min(1120px,92%); margin:auto }
+    header,nav,.actions { display:flex; align-items:center; flex-wrap:wrap; gap:1.3rem }
+    header { justify-content:space-between; padding:1rem 0; border-bottom:1px solid var(--rule) }
+    .mark { font:bold 1.6rem var(--mono); color:var(--lime); text-decoration:none }
+    nav a { font-size:.93rem; text-decoration:none }
+    .hero { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem; align-items:center; padding:1rem 0; border-bottom:1px solid var(--rule);
+      background-image:linear-gradient(90deg,transparent 97%,#283329 98%),linear-gradient(transparent 97%,#283329 98%); background-size:42px 42px }
+    .photo { display:block; width:100%; height:auto; max-width:440px; justify-self:center }
+    .intro { min-width:0; padding:.5rem 0 }
+    .label { font:.85rem/1.55 var(--mono); color:var(--lime); text-transform:uppercase }
+    h1,h2,h3,p { margin:0 }
+    h1 { font-size:5rem; line-height:1; margin:.65rem 0 1rem }
+    h1 span { display:block; color:var(--lime) }
+    .intro p:not(.label) { max-width:32ch; font-size:1.18rem }
+    .actions { margin-top:1.4rem }
+    .cta { background:var(--lime); color:var(--bg); padding:.65rem 1rem; font-weight:700; text-decoration:none; clip-path:polygon(0 0,100% 0,100% 77%,94% 100%,0 100%) }
+    .cta:hover { background:white; color:var(--bg) }
+    .band { padding:2.5rem 0; border-bottom:1px solid var(--rule) }
+    h2 { font-size:2rem; line-height:1.15; margin-bottom:1.25rem }
+    .cols { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.5rem 3rem }
+    h3 { font-size:1.22rem; margin:.25rem 0 }
+    .band p:not(.label) { color:var(--muted); max-width:66ch }
+    .project { padding:.8rem 0; border-top:1px solid var(--rule) }
+    .tech { font:.85rem/1.6 var(--mono); color:#86dfdd; display:block; margin-top:.55rem }
+    footer { padding:2rem 0; overflow-wrap:anywhere }
+    @media(max-width:960px) {
+      header { gap:.5rem } nav { gap:.85rem }
+      .hero { grid-template-columns:1fr; gap:1rem; padding:.75rem 0 1.75rem }
+      .photo { max-width:min(100%,44svh) }
+      .intro { padding:0 }
+      h1 { font-size:3rem } h1 span { display:inline }
+      .cols { grid-template-columns:1fr }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header><a class="mark" href="#profil" aria-label="Abderrafie Jaafari, accueil">AJ/</a>
+      <nav aria-label="Navigation principale"><a href="#parcours">Parcours</a><a href="#projets">Projets</a><a href="#contact">Contact</a></nav>
+    </header>
+    <main>
+      <section id="profil" class="hero">
+        <img class="photo" src="media/abderrafie-jaafari-cv.jpg" width="800" height="1000" fetchpriority="high" alt="Portrait d’Abderrafie Jaafari">
+        <div class="intro"><p class="label">Big Data / Cybersécurité</p>
+          <h1>Abderrafie <span>Jaafari</span></h1>
+          <p>Étudiant en 4e année en Big Data à l’Université Internationale de Rabat.</p>
+          <div class="actions"><a class="cta" href="#projets">Mes projets ↓</a><a href="mailto:abderrafie.jaafari@uir.ac.ma">M’écrire</a></div>
+        </div>
+      </section>
+      <section class="band" id="parcours"><h2>Parcours</h2>
+        <div class="cols"><article><p class="label">Expérience professionnelle</p><h3>Redal · Cybersécurité</h3><p>J’ai effectué un stage en cybersécurité chez Redal.</p></article>
+        <article><p class="label">Formation</p><h3>Cycle ingénieur en informatique</h3><p>Université Internationale de Rabat · 4e année, orientation Big Data et intelligence artificielle.</p></article></div>
+      </section>
+      <section class="band" id="projets"><h2>Projets</h2>
+        <div class="cols">
+          <article class="project"><h3>InfraSport / PlayGo</h3><p>Un prototype pour repérer les équipements sportifs sur une carte et réserver un terrain. Présenté en incubateur, le projet s’est classé 7e.</p><span class="tech">PHP · JavaScript · Leaflet · OpenStreetMap</span></article>
+          <article class="project"><h3>AdventureWorks</h3><p>Un pipeline ETL alimente un entrepôt de données pour analyser les ventes par mois et actualiser les résultats.</p><span class="tech">SQL · T-SQL · Data Warehouse</span></article>
+          <article class="project"><h3>Tableau de bord décisionnel</h3><p>Préparation des données et visualisation interactive des indicateurs clés.</p><span class="tech">Power BI · Excel · SQL</span></article>
+          <article class="project"><h3>PawMatch</h3><p>Application mobile de services animaliers avec authentification, profils utilisateurs et navigation entre écrans.</p><span class="tech">Android Studio · Firebase</span></article>
+          <article class="project"><h3>Analyseur lexical</h3><p>Reconnaissance des unités lexicales, gestion des priorités et détection des erreurs.</p><span class="tech">Flex · C · GCC · Linux</span></article>
+          <article class="project"><h3>Ordonnancement CPU</h3><p>Comparaison des temps d’attente et de rotation pour FIFO, SJF, SRTF et Round Robin.</p><span class="tech">Systèmes d’exploitation · Algorithmique</span></article>
+        </div>
+      </section>
+      <section class="band"><h2>Compétences</h2><div class="cols">
+        <div><h3>Développement</h3><p>C, C++, Java, PHP, JavaScript, HTML et CSS. Gestion de versions avec Git et GitHub.</p></div>
+        <div><h3>Langues</h3><p>Arabe (langue maternelle), français (C1), anglais (B2), espagnol et italien.</p></div>
+      </div></section>
+    </main>
+    <footer id="contact"><h2>Contact</h2><p>Rabat, Maroc</p><div class="actions"><a href="mailto:abderrafie.jaafari@uir.ac.ma">abderrafie.jaafari@uir.ac.ma</a><a href="tel:+212618500649">+212 618 500 649</a><a href="https://www.linkedin.com/search/results/people/?keywords=Jaafari%20Abderrafie">Me retrouver sur LinkedIn</a></div></footer>
+  </div>
+</body>
+</html>
